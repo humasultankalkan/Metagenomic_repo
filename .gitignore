@@ -1,0 +1,67 @@
+# Sequencing data and alignments (never commit these)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+
+# Analysis outputs and reference databases
+data/
+results/
+databases/
+work/
+
+# Local configuration (users copy config.example.sh to config.sh)
+config/config.sh
+
+# Logs
+logs/
+*.log
+slurm-*.out
+slurm-*.err
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp# Sequencing data and alignments (never commit these)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+
+# Analysis outputs and reference databases
+data/
+results/
+databases/
+work/
+
+# Local configuration (users copy config.example.sh to config.sh)
+config/config.sh
+
+# Logs
+logs/
+*.log
+slurm-*.out
+slurm-*.err
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
